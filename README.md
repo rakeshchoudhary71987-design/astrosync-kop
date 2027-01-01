@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/github/1519346657.svg)](https://doi.org/10.5281/zenodo.25871304)
 AstroSync-KOP: Deterministic Zero-Allocation C11 Orbital Telemetry & Zero-ARQ Packet Healing
 
 AstroSync-KOP is a deterministic, zero-heap (no malloc) C11 flight-telemetry codec and Forward Error Correction (FEC) protocol built for narrowband S-band/UHF satellite downlinks, high-altitude balloons, and deep-space links where retransmission handshakes (ARQ) are impractical.
